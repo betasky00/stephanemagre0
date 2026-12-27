@@ -18,7 +18,7 @@
   <meta name="twitter:title" content="Projets — Stéphane Magre, paysagiste à Paris" />
   <meta name="twitter:description" content="Projets de paysage de Stéphane Magre — parcs de châteaux, jardins privés, hôtels et espaces publics, en France et à l'international." />
   <meta name="twitter:image" content="https://stephanemagre.com/images/villa-01.jpg" />
-  <link rel="stylesheet" href="css/style.css?v=21" />
+  <link rel="stylesheet" href="css/style.css?v=28" />
   <link rel="icon" href="favicon.ico" sizes="32x32" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -26,7 +26,7 @@
 </head>
 <body>
   <header class="header scrolled header--solid" id="header">
-    <a href="index.html" class="header__logo">Stéphane Magre<span data-i18n="footer.sub">Paysagiste · Paris</span></a>
+    <a href="index.html" class="header__logo">Stéphane Magre <span data-i18n="home.hero.role">Paysagiste</span></a>
     <nav class="header__nav">
       <a href="index.html" data-i18n="nav.home">Accueil</a>
       <a href="projects.html" data-i18n="nav.projects">Projets</a>
@@ -51,9 +51,10 @@
 
   <section class="page-hero">
     <div class="container">
-      <span class="label fade-in" data-i18n="projects.hero.label">Réalisations</span>
+      <!-- The two lines around the title are invisible: they keep it at its original height -->
+      <span class="label fade-in" data-i18n="projects.hero.label" style="visibility:hidden" aria-hidden="true">Réalisations</span>
       <h1 class="fade-in fade-in--delay-1" data-i18n="projects.hero.h1">Projets</h1>
-      <p class="fade-in fade-in--delay-2" data-i18n="projects.hero.p">Une sélection de projets réalisés en France et à l'international.</p>
+      <p class="fade-in fade-in--delay-2" data-i18n="projects.hero.p" style="visibility:hidden" aria-hidden="true">Une sélection de projets réalisés en France et à l'international.</p>
     </div>
   </section>
 
@@ -71,7 +72,6 @@
             <h3 class="project-entry__title">Villa Privée</h3>
             <span class="project-entry__location" data-i18n="villa.meta.location">Bord de mer</span>
           </div>
-          <p data-i18n="card.villa.desc">Un jardin composé de végétaux autochtones, dans la continuité du paysage et de l'architecture.</p>
         </a>
 
         <a href="project-ambassade.html" class="project-entry fade-in fade-in--delay-1">
@@ -84,7 +84,6 @@
             <h3 class="project-entry__title">Ambassade de France à Cuba</h3>
             <span class="project-entry__location" data-i18n="ambassade.meta.location">La Havane, Cuba</span>
           </div>
-          <p data-i18n="card.ambassade.desc">Le jardin de la résidence de l'Ambassadeur de France à La Havane, lieu de partage et de mémoire.</p>
         </a>
 
         <a href="project-jardin-prive.html" class="project-entry fade-in">
@@ -95,7 +94,6 @@
             <h3 class="project-entry__title">Jardin Privé</h3>
             <span class="project-entry__location" data-i18n="jardin.meta.location">Auvergne, France</span>
           </div>
-          <p data-i18n="card.jardin.desc">Une propriété de deux hectares en Auvergne : prairie, lavoir, verger et potager.</p>
         </a>
 
         <a href="project-iberostar.html" class="project-entry fade-in fade-in--delay-1">
@@ -106,7 +104,6 @@
             <h3 class="project-entry__title">Hôtel Iberostar Grand Packard</h3>
             <span class="project-entry__location" data-i18n="iberostar.meta.location">La Havane, Cuba</span>
           </div>
-          <p data-i18n="card.iberostar.desc">Un patio au rez-de-chaussée et des jardins suspendus en terrasse, au cœur de La Havane.</p>
         </a>
 
         <a href="project-normaliennes.html" class="project-entry fade-in fade-in--delay-1">
@@ -119,7 +116,6 @@
             <h3 class="project-entry__title">Les Normaliennes</h3>
             <span class="project-entry__location" data-i18n="normaliennes.meta.location">Clermont-Ferrand, France</span>
           </div>
-          <p data-i18n="card.normaliennes.desc">La requalification d'un îlot urbain en Auvergne : une allée en pierre de Volvic et deux hectares de jardins.</p>
         </a>
 
         <a href="project-melina.html" class="project-entry fade-in">
@@ -130,7 +126,6 @@
             <h3 class="project-entry__title">Hôtel Meliá Internacional</h3>
             <span class="project-entry__location" data-i18n="melina.meta.location">Varadero, Cuba</span>
           </div>
-          <p data-i18n="card.melina.desc">Six hectares de jardin botanique tropical en bord de mer, à Varadero.</p>
         </a>
 
         <a href="project-prado.html" class="project-entry fade-in fade-in--delay-1">
@@ -141,7 +136,6 @@
             <h3 class="project-entry__title">Hôtel Prado Malecón</h3>
             <span class="project-entry__location" data-i18n="prado.meta.location">La Havane, Cuba</span>
           </div>
-          <p data-i18n="card.prado.desc">Un patio-jardin de 300 m² entre le Paseo del Prado et le Malecón.</p>
         </a>
 
         <a href="project-cayo-cruz.html" class="project-entry fade-in">
@@ -152,7 +146,6 @@
             <h3 class="project-entry__title">Pôle Touristique Cayo Cruz</h3>
             <span class="project-entry__location" data-i18n="cayo.meta.location">Cayo Cruz, Cuba</span>
           </div>
-          <p data-i18n="card.cayo.desc">Quinze hectares sur une île des Caraïbes, conçus pour préserver le paysage existant.</p>
         </a>
 
         <a href="project-corona.html" class="project-entry fade-in fade-in--delay-1">
@@ -165,7 +158,6 @@
             <h3 class="project-entry__title">Hôtel Corona</h3>
             <span class="project-entry__location" data-i18n="corona.meta.location">La Havane, Cuba</span>
           </div>
-          <p data-i18n="card.corona.desc">Un patio de 1 000 m² au cœur d'un ancien bâtiment réhabilité : granit noir et végétation tropicale.</p>
         </a>
 
         <a href="project-la-traversee.html" class="project-entry fade-in">
@@ -176,31 +168,16 @@
             <h3 class="project-entry__title">La Traversée</h3>
             <span class="project-entry__location" data-i18n="traversee.meta.location">Littoral</span>
           </div>
-          <p data-i18n="card.traversee.desc">Une promenade littorale entre roches, eau et végétation halophile.</p>
         </a>
 
       </div>
     </div>
   </section>
 
-  <section class="section cta">
-    <div class="container">
-      <span class="label fade-in" style="text-align:center;display:block" data-i18n="projects.cta.label">Commandes</span>
-      <h2 class="fade-in fade-in--delay-1" data-i18n-html="projects.cta.h2">Pour une commande<br>ou une collaboration.</h2>
-      <a href="contact.html" class="btn btn--outline fade-in fade-in--delay-3" data-i18n="btn.in-touch">Prendre contact</a>
-    </div>
-  </section>
-
   <footer class="footer"><div class="container"><div class="footer__inner">
-    <div class="footer__logo">Stéphane Magre<span data-i18n="footer.sub">Paysagiste · Paris</span></div>
-    <nav class="footer__nav">
-      <a href="index.html" data-i18n="nav.home">Accueil</a>
-      <a href="projects.html" data-i18n="nav.projects">Projets</a>
-      <a href="about.html" data-i18n="nav.about">À propos</a>
-      <a href="contact.html" data-i18n="nav.contact">Contact</a>
-    </nav>
     <div class="footer__copy" data-i18n="footer.copy">© 2026 Stéphane Magre</div>
   </div></div></footer>
+
   <script src="js/main.js?v=21"></script>
 </body>
 </html>

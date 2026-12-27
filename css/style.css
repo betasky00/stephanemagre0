@@ -198,18 +198,8 @@ p {
   letter-spacing: 0.04em;
   color: var(--white);
   transition: color var(--fast);
-  line-height: 1.2;
-}
-
-.header__logo span {
-  display: block;
-  font-size: 0.6rem;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  font-family: var(--sans);
-  font-weight: 300;
-  opacity: 0.75;
-  margin-top: 0.2rem;
+  line-height: 2.3rem; /* same height as the former two lines: the header does not move */
+  white-space: nowrap;
 }
 
 .header--home .header__logo {
@@ -1635,4 +1625,29 @@ p {
   .credibility__stats { grid-template-columns: 1fr; }
   .project-index__item { grid-template-columns: 1fr; gap: 0.3rem; }
   .project-index__num { display: none; }
+}
+
+/* ============================================================
+   Home: one screen, the name only.
+   The original lines below the name stay in place but invisible, so every
+   browser puts the name exactly where it has always been.
+   ============================================================ */
+.home { overflow: hidden; }
+/* --sb: width of the scrollbar this page no longer has, so nothing shifts */
+.home .header { right: var(--sb, 0px); }
+.home .hero__content { left: clamp(calc(var(--sb, 0px) / -2), calc((var(--max) - 100vw) / 2), 0px); }
+.home .hero__title { max-width: none; white-space: nowrap; }
+.home .hero__space { visibility: hidden; }
+@media (max-width: 600px) {
+  .home .hero__title [data-i18n="home.hero.role"] { display: block; margin-bottom: -1.08em; }
+}
+
+/* Footer: the copyright only, where it has always been */
+.footer__inner { justify-content: flex-end; }
+
+/* À propos: keep the face in frame */
+.about-intro__image img { object-position: 50% 22%; }
+
+@media (max-width: 480px) {
+  .header__logo:lang(en) { font-size: 1.05rem; letter-spacing: 0.01em; }
 }
