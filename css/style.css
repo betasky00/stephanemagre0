@@ -1647,6 +1647,9 @@ p {
 
 /* À propos: keep the face in frame */
 .about-intro__image img { object-position: 50% 22%; }
+@media (max-width: 768px) {
+  .about-intro__image { aspect-ratio: 3 / 4; } /* tall on phones, as on desktop */
+}
 
 @media (max-width: 480px) {
   .header__logo:lang(en) { font-size: 1.05rem; letter-spacing: 0.01em; }
