@@ -18,10 +18,10 @@
   <meta name="twitter:title" content="À propos — Stéphane Magre, paysagiste · ENSP Versailles" />
   <meta name="twitter:description" content="Stéphane Magre est paysagiste, diplômé de l'École Nationale Supérieure du Paysage de Versailles. Il conçoit et assure le suivi de jardins et de paysages sur mesure, en France et à l'international." />
   <meta name="twitter:image" content="https://stephanemagre.com/images/villa-01.jpg" />
-  <link rel="stylesheet" href="css/style.css?v=21" />
-  <link rel="icon" href="favicon.ico" sizes="32x32" />
-  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2" />
-  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/style.css?v=32" />
+  <link rel="icon" href="favicon.ico?v=3" sizes="32x32" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=3" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
   <script src="js/i18n.js?v=21"></script>
   <script type="application/ld+json">
   {
@@ -41,7 +41,7 @@
 </head>
 <body>
   <header class="header scrolled header--solid" id="header">
-    <a href="index.html" class="header__logo">Stéphane Magre<span data-i18n="footer.sub">Paysagiste · Paris</span></a>
+    <a href="index.html" class="header__logo">Stéphane Magre <span data-i18n="home.hero.role">Paysagiste</span></a>
     <nav class="header__nav">
       <a href="index.html" data-i18n="nav.home">Accueil</a>
       <a href="projects.html" data-i18n="nav.projects">Projets</a>
@@ -64,69 +64,71 @@
     <div class="lang-toggle"><button class="lang-btn lang-btn--active" data-lang="fr">FR</button><span class="lang-sep">|</span><button class="lang-btn" data-lang="en">EN</button></div>
   </nav>
 
-  <section class="page-hero">
+  <section class="page-hero page-hero--index">
     <div class="container">
-      <span class="label fade-in" data-i18n="about.hero.label">La pratique</span>
-      <h1 class="fade-in fade-in--delay-1" data-i18n="about.hero.h1">À propos</h1>
-      <p class="fade-in fade-in--delay-2" data-i18n="about.hero.p">Stéphane Magre est paysagiste, diplômé de l'École Nationale Supérieure du Paysage de Versailles.</p>
-      <p class="fade-in fade-in--delay-2" data-i18n="about.hero.p2">Il conçoit et assure le suivi de jardins et de paysages sur mesure, en France et à l'international — de la conception à la livraison.</p>
+      <h1 class="fade-in" data-i18n="about.hero.h1">À propos</h1>
     </div>
   </section>
 
-  <!-- Intro -->
-  <section class="about-intro">
+  <!-- Portrait -->
+  <section class="about-open">
     <div class="container">
-      <div class="about-intro__inner">
-        <div class="about-intro__image fade-in">
-          <img src="images/villa-01.jpg"
-               srcset="images/w1600/villa-01.jpg 1600w, images/villa-01.jpg 2400w"
-               sizes="(max-width: 1024px) 100vw, 50vw"
-               alt="Stéphane Magre, paysagiste DPLG — jardin de villa privée" decoding="async" />
+      <div class="about-open__inner">
+        <div class="about-open__image fade-in">
+          <img src="images/portrait.jpg" width="1023" height="1537" alt="Portrait de Stéphane Magre, paysagiste" decoding="async" />
         </div>
-        <div class="about-intro__text fade-in fade-in--delay-2">
-          <span class="label" data-i18n="about.intro.label">Philosophie</span>
-          <p class="lead" data-i18n="about.intro.lead">Mon travail repose sur une lecture fine du site — sa topographie, sa géographie, son patrimoine végétal. Chaque projet naît de cette attention portée au lieu et au vivant.</p>
-          <p data-i18n="about.intro.p1">Cette démarche construit des paysages cohérents, adaptés à leurs usages et à leur environnement. La composition s'appuie sur une palette végétale précise, pensée comme une matière évolutive et durable, capable de répondre aux transformations du climat. La forme du projet découle ainsi des qualités du site, de ses usages et des dynamiques du vivant.</p>
-          <a href="projects.html" class="btn btn--dark" style="margin-top:2rem;">
-            <span data-i18n="btn.view-projects">Voir les projets</span>
-            <span class="btn__arrow"></span>
-          </a>
+        <div class="about-open__text fade-in fade-in--delay-1">
+          <div>
+            <p class="about-open__lead" data-i18n="about.hero.p">Stéphane Magre est paysagiste, diplômé de l'École Nationale Supérieure du Paysage de Versailles.</p>
+            <p data-i18n="about.hero.p2">Il conçoit et assure le suivi de jardins et de paysages sur mesure, en France et à l'international — de la conception à la livraison.</p>
+          </div>
+          <div>
+            <span class="label" data-i18n="about.intro.label">Philosophie</span>
+            <p data-i18n="about.intro.lead">Mon travail repose sur une lecture fine du site — sa topographie, sa géographie, son patrimoine végétal. Chaque projet naît de cette attention portée au lieu et au vivant.</p>
+            <p data-i18n="about.intro.p1">Cette démarche construit des paysages cohérents, adaptés à leurs usages et à leur environnement. La composition s'appuie sur une palette végétale précise, pensée comme une matière évolutive et durable, capable de répondre aux transformations du climat. La forme du projet découle ainsi des qualités du site, de ses usages et des dynamiques du vivant.</p>
+            <a href="projects.html" class="btn btn--dark">
+              <span data-i18n="btn.view-projects">Voir les projets</span>
+              <span class="btn__arrow"></span>
+            </a>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Philosophy -->
-  <section class="section about-philosophy">
+  <!-- Principles: the titles lead, each one opens on click -->
+  <section class="section principles">
     <div class="container">
-      <div class="container--mid" style="padding:0;">
-        <span class="label fade-in" data-i18n="about.philosophy.label">Principes</span>
-        <h2 class="fade-in fade-in--delay-1" data-i18n-html="about.philosophy.h2">Comment j'aborde<br>le projet de paysage.</h2>
-        <div class="philosophy-grid">
-          <div class="philosophy-item fade-in fade-in--delay-1">
-            <h4 data-i18n="about.philo.01.h4">La lecture du site</h4>
+      <div class="principles__inner">
+        <div class="principles__head fade-in">
+          <span class="label" data-i18n="about.philosophy.label">Principes</span>
+          <h2 data-i18n-html="about.philosophy.h2">Comment j'aborde<br>le projet de paysage.</h2>
+        </div>
+        <div class="principles__list fade-in fade-in--delay-1">
+          <details class="principle" name="principes" open>
+            <summary><h3 data-i18n="about.philo.01.h4">La lecture du site</h3></summary>
             <p data-i18n="about.philo.01.p">Chaque site a une logique — une topographie, une géographie, un patrimoine végétal, une écologie existante. Le projet naît de l'observation et de la compréhension de ces différentes strates. La forme du projet découle de cette compréhension : regarder avant de dessiner, comprendre avant de transformer.</p>
-          </div>
-          <div class="philosophy-item fade-in fade-in--delay-2">
-            <h4 data-i18n="about.philo.02.h4">Le végétal comme matière première</h4>
+          </details>
+          <details class="principle" name="principes">
+            <summary><h3 data-i18n="about.philo.02.h4">Le végétal comme matière première</h3></summary>
             <p data-i18n="about.philo.02.p">Le végétal constitue la matière première du projet de paysage. Par sa structure, ses volumes, ses textures et ses saisons, il organise l'espace, compose les vues et accompagne les usages. En dialogue avec les qualités propres du site, il permet de façonner des paysages cohérents, sensibles et vivants.</p>
-          </div>
-          <div class="philosophy-item fade-in fade-in--delay-3">
-            <h4 data-i18n="about.philo.03.h4">Une palette végétale pour le siècle à venir</h4>
+          </details>
+          <details class="principle" name="principes">
+            <summary><h3 data-i18n="about.philo.03.h4">Une palette végétale pour le siècle à venir</h3></summary>
             <p data-i18n="about.philo.03.p">Le climat transforme les conditions de nos paysages. Je compose des palettes végétales capables d'évoluer avec elles, en conciliant résilience, pérennité et identité du lieu. Préserver l'esprit d'un paysage, c'est aussi anticiper ce qu'il deviendra demain.</p>
-          </div>
-          <div class="philosophy-item fade-in">
-            <h4 data-i18n="about.philo.04.h4">Des paysages pour le vivant</h4>
+          </details>
+          <details class="principle" name="principes">
+            <summary><h3 data-i18n="about.philo.04.h4">Des paysages pour le vivant</h3></summary>
             <p data-i18n="about.philo.04.p">Je compose des paysages dynamiques, ancrés dans leur contexte, qui accueillent les différentes formes du vivant et s'inscrivent dans les équilibres écologiques du lieu. Leur pérennité repose sur leur capacité à évoluer avec le vivant et à s'adapter aux transformations du milieu.</p>
-          </div>
-          <div class="philosophy-item fade-in fade-in--delay-1">
-            <h4 data-i18n="about.philo.05.h4">En dialogue avec l'architecture</h4>
+          </details>
+          <details class="principle" name="principes">
+            <summary><h3 data-i18n="about.philo.05.h4">En dialogue avec l'architecture</h3></summary>
             <p data-i18n="about.philo.05.p">Le paysage se construit aussi dans son dialogue avec l'architecture. Je porte une attention particulière aux proportions, aux matières, aux cadrages et aux usages, qui donnent au projet sa cohérence et sa profondeur. Le paysage n'est alors ni un décor ni un espace résiduel, mais une composante à part entière du projet.</p>
-          </div>
-          <div class="philosophy-item fade-in fade-in--delay-2">
-            <h4 data-i18n="about.philo.06.h4">Concevoir, réaliser, accompagner</h4>
+          </details>
+          <details class="principle" name="principes">
+            <summary><h3 data-i18n="about.philo.06.h4">Concevoir, réaliser, accompagner</h3></summary>
             <p data-i18n="about.philo.06.p">J'accompagne chaque projet de la conception au suivi de chantier, dans un dialogue constant avec les différents intervenants. Une fois le projet réalisé, la relation peut se poursuivre autour de son entretien, de son évolution et de sa pérennité dans le temps.</p>
-          </div>
+          </details>
         </div>
       </div>
     </div>
@@ -216,16 +218,6 @@
     </div>
   </section>
 
-  <footer class="footer"><div class="container"><div class="footer__inner">
-    <div class="footer__logo">Stéphane Magre<span data-i18n="footer.sub">Paysagiste · Paris</span></div>
-    <nav class="footer__nav">
-      <a href="index.html" data-i18n="nav.home">Accueil</a>
-      <a href="projects.html" data-i18n="nav.projects">Projets</a>
-      <a href="about.html" data-i18n="nav.about">À propos</a>
-      <a href="contact.html" data-i18n="nav.contact">Contact</a>
-    </nav>
-    <div class="footer__copy" data-i18n="footer.copy">© 2026 Stéphane Magre</div>
-  </div></div></footer>
   <script src="js/main.js?v=21"></script>
 </body>
 </html>
